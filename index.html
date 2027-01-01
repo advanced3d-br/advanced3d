@@ -425,7 +425,7 @@ footer{border-top:1px solid var(--line2);background:var(--bg2);padding:64px 0 11
           <ul>
             <li>Logo e nome em camadas de cor, com acabamento limpo</li>
             <li>Prévia do modelo antes da produção</li>
-            <li>50% na confirmação e 50% na entrega</li>
+            <li>Pagamento antecipado: o valor integral confirma o pedido e libera a produção</li>
             <li>Quantidades para eventos e brindes corporativos</li>
           </ul>
           <a class="btn btn-primary" href="https://wa.me/5574999167686?text=Ol%C3%A1%2C%20ADVANCED%203D%21%20Quero%20criar%20uma%20pe%C3%A7a%20personalizada.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F" target="_blank" rel="noopener">Criar minha peça personalizada</a>
@@ -450,7 +450,7 @@ footer{border-top:1px solid var(--line2);background:var(--bg2);padding:64px 0 11
       </div>
       <div class="terms">
         <span>Pix, cartão de crédito, débito ou dinheiro</span>
-        <span>Personalizados: 50% + 50%</span>
+        <span>Pagamento antecipado: valor integral para confirmar o pedido</span>
         <span>Atendimento das 8h às 20h</span>
       </div>
     </div>
@@ -487,7 +487,7 @@ footer{border-top:1px solid var(--line2);background:var(--bg2);padding:64px 0 11
         <details><summary>Posso escolher a cor e o tamanho da peça?</summary><p>Sim. A maioria das peças pode ser produzida em outras cores e tamanhos — é só indicar no pedido de orçamento que confirmamos a disponibilidade e o valor.</p></details>
         <details><summary>Qual é o prazo de produção?</summary><p>Peças pequenas levam de 2 a 3 dias úteis. Peças maiores ou personalizados mais complexos têm o prazo confirmado no orçamento, antes de você fechar o pedido.</p></details>
         <details><summary>Vocês enviam para outras cidades?</summary><p>Sim, enviamos para todo o Brasil com frete por conta do cliente. Quem é de Barra-BA também pode retirar pessoalmente.</p></details>
-        <details><summary>Quais são as formas de pagamento?</summary><p>Pix, cartão de crédito, cartão de débito ou dinheiro. Em peças personalizadas, são 50% na confirmação do pedido e 50% na entrega.</p></details>
+        <details><summary>Quais são as formas de pagamento?</summary><p>Pix, cartão de crédito, cartão de débito ou dinheiro. O pagamento é antecipado: o valor integral confirma o pedido e libera a produção da sua peça.</p></details>
         <details><summary>Vocês fazem peças com a logo da minha empresa?</summary><p>Fazemos. Chaveiros, letreiros de mesa e brindes com a sua logo em camadas de cor, com prévia do modelo para aprovação antes da produção.</p></details>
       </div>
     </div>
@@ -816,7 +816,7 @@ function openProduct(id){
     "<div><dt>Material</dt><dd>"+p.material+"</dd></div>" +
     "<div><dt>Produção</dt><dd>"+p.prazo+"</dd></div>" +
     "<div><dt>Entrega</dt><dd>Retirada em Barra-BA ou envio nacional</dd></div>" +
-    "<div><dt>Pagamento</dt><dd>Pix, cartão ou dinheiro</dd></div>";
+    "<div><dt>Pagamento</dt><dd>Antecipado — Pix, cartão ou dinheiro</dd></div>";
   var rel = PRODUCTS.filter(function(x){return x.id!==p.id;})
     .sort(function(a,b){ return (b.cat===p.cat)-(a.cat===p.cat); }).slice(0,3);
   $("#relatedGrid").innerHTML = rel.map(cardHTML).join("");
